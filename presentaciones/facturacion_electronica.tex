@@ -1,0 +1,800 @@
+\documentclass[aspectratio=169]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage{fontawesome5}
+\usepackage{hyperref}
+
+% Tema y colores personalizados
+\usetheme{Madrid}
+\usecolortheme{default}
+
+% Definir colores corporativos
+\definecolor{azulprincipal}{RGB}{0,102,204}
+\definecolor{azuloscuro}{RGB}{0,51,102}
+\definecolor{verdeclaro}{RGB}{102,204,102}
+\definecolor{naranjaacento}{RGB}{255,153,51}
+\definecolor{grisclaro}{RGB}{240,240,240}
+
+\setbeamercolor{structure}{fg=azulprincipal}
+\setbeamercolor{palette primary}{bg=azulprincipal,fg=white}
+\setbeamercolor{palette secondary}{bg=azuloscuro,fg=white}
+\setbeamercolor{palette tertiary}{bg=azuloscuro,fg=white}
+\setbeamercolor{palette quaternary}{bg=azulprincipal,fg=white}
+\setbeamercolor{titlelike}{parent=palette primary}
+\setbeamercolor{block title}{bg=azulprincipal,fg=white}
+\setbeamercolor{block body}{bg=grisclaro,fg=black}
+\setbeamercolor{block title example}{bg=verdeclaro,fg=white}
+\setbeamercolor{block body example}{bg=grisclaro,fg=black}
+
+% Información del documento
+\title[Facturación Electrónica]{Facturación Electrónica en España}
+\subtitle{Marco Legal, Obligaciones y Ventajas}
+\author{Presentación Profesional}
+\date{\today}
+\institute{Curso de Facturación Digital}
+
+% Logo en el pie de página
+\logo{\includegraphics[height=0.8cm]{}}
+
+\begin{document}
+
+% Diapositiva de título
+\begin{frame}
+\titlepage
+\end{frame}
+
+% Índice
+\begin{frame}{Índice}
+\tableofcontents
+\end{frame}
+
+% SECCIÓN 1: ¿Qué es una factura electrónica?
+\section{¿Qué es una Factura Electrónica?}
+
+\begin{frame}{¿Qué es una Factura Electrónica?}
+\begin{block}{Definición}
+Una \textbf{factura electrónica} es un documento digital que cumple con los mismos requisitos legales y fiscales que una factura en papel, pero que se genera, envía, recibe y conserva en formato electrónico.
+\end{block}
+
+\vspace{0.5cm}
+
+\begin{columns}[T]
+\column{0.5\textwidth}
+\textbf{Características principales:}
+\begin{itemize}
+\item Formato estructurado (XML)
+\item Firma electrónica avanzada
+\item Garantiza autenticidad e integridad
+\item Validez legal plena
+\end{itemize}
+
+\column{0.5\textwidth}
+\begin{center}
+\begin{tikzpicture}
+\draw[fill=azulprincipal!30, draw=azulprincipal, line width=2pt, rounded corners] (0,0) rectangle (3,2.5);
+\node at (1.5,2) {\Large \textbf{Factura}};
+\node at (1.5,1.5) {\Large \textbf{Electrónica}};
+\draw[fill=verdeclaro, draw=verdeclaro!80, line width=1pt] (0.3,0.3) rectangle (2.7,1);
+\node at (1.5,0.65) {\footnotesize Formato XML};
+\end{tikzpicture}
+\end{center}
+\end{columns}
+\end{frame}
+
+\begin{frame}{Diferencias con la Factura Tradicional}
+\begin{center}
+\begin{tabular}{|p{4cm}|p{4cm}|p{4cm}|}
+\hline
+\rowcolor{azulprincipal!80}
+\textcolor{white}{\textbf{Aspecto}} & \textcolor{white}{\textbf{Factura Papel}} & \textcolor{white}{\textbf{Factura Electrónica}} \\
+\hline
+\rowcolor{grisclaro}
+Formato & Físico (papel) & Digital (XML, PDF) \\
+\hline
+Envío & Correo postal & Plataforma digital \\
+\hline
+\rowcolor{grisclaro}
+Almacenamiento & Archivo físico & Servidor/nube \\
+\hline
+Firma & Manuscrita & Electrónica avanzada \\
+\hline
+\rowcolor{grisclaro}
+Validación & Manual & Automática \\
+\hline
+Costes & Altos (papel, envío) & Reducidos \\
+\hline
+\end{tabular}
+\end{center}
+\end{frame}
+
+% SECCIÓN 2: Ley 25/2013
+\section{Marco Legal: Ley 25/2013}
+
+\begin{frame}{¿A qué obliga la Ley 25/2013?}
+\begin{block}{Ley 25/2013, de 27 de diciembre}
+Ley de impulso de la factura electrónica y creación del registro contable de facturas en el Sector Público.
+\end{block}
+
+\vspace{0.3cm}
+
+\textbf{Principales obligaciones:}
+
+\begin{enumerate}
+\item \textbf{Facturación electrónica obligatoria} para proveedores de las Administraciones Públicas
+\item Creación del \textbf{Punto General de Entrada de Facturas Electrónicas (FACe)}
+\item Establecimiento de \textbf{formatos estándar} (Facturae 3.2 o superior)
+\item \textbf{Registro contable} de todas las facturas recibidas
+\item Plazos máximos de pago de 30 días (general) o 60 días (excepcional)
+\end{enumerate}
+\end{frame}
+
+\begin{frame}{Objetivos de la Ley 25/2013}
+\begin{columns}[T]
+\column{0.5\textwidth}
+\begin{block}{Objetivos Principales}
+\begin{itemize}
+\item Modernizar la Administración
+\item Reducir la morosidad
+\item Aumentar la transparencia
+\item Mejorar la eficiencia
+\item Reducir costes administrativos
+\end{itemize}
+\end{block}
+
+\column{0.5\textwidth}
+\begin{exampleblock}{Beneficios Esperados}
+\begin{itemize}
+\item Ahorro de 2.400 millones €/año
+\item Reducción de plazos de pago
+\item Mayor control presupuestario
+\item Simplificación administrativa
+\item Sostenibilidad ambiental
+\end{itemize}
+\end{exampleblock}
+\end{columns}
+\end{frame}
+
+% SECCIÓN 3: Obligatoriedad
+\section{Obligatoriedad de la Facturación Electrónica}
+
+\begin{frame}{¿Para quién es obligatorio?}
+\begin{block}{Ámbito de aplicación}
+La facturación electrónica es \textbf{obligatoria} para todos los proveedores que realicen operaciones con las Administraciones Públicas españolas.
+\end{block}
+
+\vspace{0.3cm}
+
+\textbf{Incluye:}
+\begin{itemize}
+\item Administración General del Estado
+\item Comunidades Autónomas
+\item Entidades Locales (Ayuntamientos, Diputaciones)
+\item Organismos autónomos
+\item Entidades públicas empresariales
+\item Universidades públicas
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Calendario de Implantación}
+\begin{center}
+\begin{tikzpicture}[scale=0.9]
+% Línea de tiempo
+\draw[line width=2pt, azulprincipal] (0,0) -- (12,0);
+
+% 2015 - Grandes empresas
+\draw[fill=naranjaacento, draw=azuloscuro, line width=1pt] (2,-0.3) rectangle (3,0.3);
+\node[above] at (2.5,0.5) {\textbf{15 Enero 2015}};
+\node[below, text width=3cm, align=center] at (2.5,-1) {\footnotesize Grandes empresas y sociedades};
+
+% 2015 - Resto
+\draw[fill=verdeclaro, draw=azuloscuro, line width=1pt] (6,-0.3) rectangle (7,0.3);
+\node[above] at (6.5,0.5) {\textbf{15 Enero 2015}};
+\node[below, text width=3cm, align=center] at (6.5,-1) {\footnotesize Administración General del Estado};
+
+% 2018 - Entidades locales
+\draw[fill=azulprincipal!60, draw=azuloscuro, line width=1pt] (10,-0.3) rectangle (11,0.3);
+\node[above] at (10.5,0.5) {\textbf{15 Enero 2018}};
+\node[below, text width=3cm, align=center] at (10.5,-1) {\footnotesize Entidades locales (<5.000 hab.)};
+\end{tikzpicture}
+\end{center}
+
+\vspace{0.5cm}
+
+\begin{alertblock}{Importante}
+Desde el 15 de enero de 2018, \textbf{TODOS} los proveedores de cualquier Administración Pública deben facturar electrónicamente, independientemente de su tamaño.
+\end{alertblock}
+\end{frame}
+
+\begin{frame}{Excepciones a la Obligatoriedad}
+\begin{block}{Casos exceptuados}
+No están obligados a emitir factura electrónica:
+\end{block}
+
+\begin{enumerate}
+\item Facturas de importe \textbf{inferior a 5.000 euros} (IVA incluido)
+\begin{itemize}
+\item Salvo que sean resultado de la agregación de varias operaciones
+\end{itemize}
+
+\item Facturas emitidas por \textbf{personas físicas} en régimen de estimación objetiva (módulos)
+
+\item Facturas que documenten operaciones de \textbf{servicios postales universales}
+
+\item Contratos clasificados como \textbf{secretos o reservados}
+\end{enumerate}
+
+\vspace{0.3cm}
+
+\begin{alertblock}{Nota}
+Aunque no sea obligatorio, siempre es posible emitir factura electrónica voluntariamente.
+\end{alertblock}
+\end{frame}
+
+% SECCIÓN 4: Ventajas
+\section{Ventajas de la Factura Electrónica}
+
+\begin{frame}{Ventajas para las Empresas}
+\begin{columns}[T]
+\column{0.5\textwidth}
+\textbf{Ventajas Económicas:}
+\begin{itemize}
+\item \textcolor{verdeclaro}{\textbf{Ahorro de costes}} (papel, impresión, envío)
+\item Reducción de \textbf{errores} y devoluciones
+\item \textbf{Cobros más rápidos}
+\item Menor coste de almacenamiento
+\end{itemize}
+
+\vspace{0.3cm}
+
+\textbf{Ventajas Operativas:}
+\begin{itemize}
+\item \textbf{Automatización} de procesos
+\item Integración con sistemas contables
+\item \textbf{Trazabilidad} completa
+\item Búsqueda y consulta rápida
+\end{itemize}
+
+\column{0.5\textwidth}
+\textbf{Ventajas Legales:}
+\begin{itemize}
+\item \textbf{Validez legal} plena
+\item Cumplimiento normativo
+\item Reducción de \textbf{fraude fiscal}
+\item Auditorías más sencillas
+\end{itemize}
+
+\vspace{0.3cm}
+
+\textbf{Ventajas Ambientales:}
+\begin{itemize}
+\item \textcolor{verdeclaro}{\textbf{Sostenibilidad}}
+\item Reducción de papel
+\item Menor huella de carbono
+\item Responsabilidad corporativa
+\end{itemize}
+\end{columns}
+\end{frame}
+
+\begin{frame}{Ventajas en Cifras}
+\begin{center}
+\begin{tikzpicture}
+% Ahorro de costes
+\draw[fill=azulprincipal!30, draw=azulprincipal, line width=2pt, rounded corners] (0,3) rectangle (3,5);
+\node[text width=2.5cm, align=center] at (1.5,4.3) {\textbf{Ahorro}};
+\node[text width=2.5cm, align=center] at (1.5,3.7) {\Large \textbf{80\%}};
+\node[text width=2.5cm, align=center] at (1.5,3.2) {\footnotesize en costes};
+
+% Reducción de tiempo
+\draw[fill=verdeclaro!30, draw=verdeclaro, line width=2pt, rounded corners] (3.5,3) rectangle (6.5,5);
+\node[text width=2.5cm, align=center] at (5,4.3) {\textbf{Tiempo}};
+\node[text width=2.5cm, align=center] at (5,3.7) {\Large \textbf{60\%}};
+\node[text width=2.5cm, align=center] at (5,3.2) {\footnotesize menos tiempo};
+
+% Reducción de errores
+\draw[fill=naranjaacento!30, draw=naranjaacento, line width=2pt, rounded corners] (7,3) rectangle (10,5);
+\node[text width=2.5cm, align=center] at (8.5,4.3) {\textbf{Errores}};
+\node[text width=2.5cm, align=center] at (8.5,3.7) {\Large \textbf{90\%}};
+\node[text width=2.5cm, align=center] at (8.5,3.2) {\footnotesize menos errores};
+
+% ROI
+\draw[fill=azuloscuro!30, draw=azuloscuro, line width=2pt, rounded corners] (10.5,3) rectangle (13.5,5);
+\node[text width=2.5cm, align=center] at (12,4.3) {\textbf{ROI}};
+\node[text width=2.5cm, align=center] at (12,3.7) {\Large \textbf{6-12}};
+\node[text width=2.5cm, align=center] at (12,3.2) {\footnotesize meses};
+
+% Texto inferior
+\node[text width=13cm, align=center] at (6.75,2.3) {\textit{Fuente: Estudios de la Comisión Europea sobre facturación electrónica}};
+\end{tikzpicture}
+\end{center}
+\end{frame}
+
+\begin{frame}{Comparativa de Costes}
+\begin{center}
+\begin{tabular}{|l|c|c|c|}
+\hline
+\rowcolor{azulprincipal!80}
+\textcolor{white}{\textbf{Concepto}} & \textcolor{white}{\textbf{Factura Papel}} & \textcolor{white}{\textbf{Factura Electrónica}} & \textcolor{white}{\textbf{Ahorro}} \\
+\hline
+\rowcolor{grisclaro}
+Emisión & 8-10 € & 1-2 € & \textcolor{verdeclaro}{\textbf{80\%}} \\
+\hline
+Envío & 1-3 € & 0,10 € & \textcolor{verdeclaro}{\textbf{95\%}} \\
+\hline
+\rowcolor{grisclaro}
+Procesamiento & 15-20 € & 3-5 € & \textcolor{verdeclaro}{\textbf{75\%}} \\
+\hline
+Almacenamiento & 2-5 €/año & 0,20 €/año & \textcolor{verdeclaro}{\textbf{90\%}} \\
+\hline
+\rowcolor{grisclaro}
+\textbf{TOTAL} & \textbf{26-38 €} & \textbf{4-7 €} & \textcolor{verdeclaro}{\textbf{82\%}} \\
+\hline
+\end{tabular}
+\end{center}
+
+\vspace{0.5cm}
+
+\begin{exampleblock}{Ejemplo práctico}
+Una empresa que emite 1.000 facturas al año puede ahorrar entre \textbf{22.000 y 31.000 euros anuales} con la facturación electrónica.
+\end{exampleblock}
+\end{frame}
+
+% SECCIÓN 5: Generación de facturas
+\section{Generación de Facturas Electrónicas}
+
+\begin{frame}{¿Cómo se genera una Factura Electrónica?}
+\begin{block}{Requisitos técnicos}
+Para generar una factura electrónica válida para la Administración se necesita:
+\end{block}
+
+\begin{enumerate}
+\item \textbf{Formato Facturae} (versión 3.2 o superior)
+\begin{itemize}
+\item Formato XML estructurado
+\item Definido por el Ministerio de Hacienda
+\end{itemize}
+
+\item \textbf{Firma electrónica avanzada}
+\begin{itemize}
+\item Certificado digital reconocido
+\item Garantiza autenticidad e integridad
+\end{itemize}
+
+\item \textbf{Contenido obligatorio}
+\begin{itemize}
+\item Datos del emisor y receptor
+\item Número y fecha de factura
+\item Descripción de bienes/servicios
+\item Base imponible, IVA y total
+\end{itemize}
+\end{enumerate}
+\end{frame}
+
+\begin{frame}{Métodos de Generación}
+\begin{columns}[T]
+\column{0.5\textwidth}
+\begin{block}{1. Software de facturación}
+\begin{itemize}
+\item Programas especializados
+\item Integración con contabilidad
+\item Generación automática
+\item Ejemplos: Contaplus, A3, SAP
+\end{itemize}
+\end{block}
+
+\begin{block}{2. Plataformas online}
+\begin{itemize}
+\item Servicios en la nube
+\item Sin instalación
+\item Acceso desde cualquier lugar
+\item Ejemplos: Sage, Holded, Factusol
+\end{itemize}
+\end{block}
+
+\column{0.5\textwidth}
+\begin{block}{3. Herramientas gratuitas}
+\begin{itemize}
+\item Portal FACe
+\item Herramienta de la AEAT
+\item Ideal para pequeños proveedores
+\item Sin coste
+\end{itemize}
+\end{block}
+
+\begin{block}{4. Desarrollo propio}
+\begin{itemize}
+\item Integración en ERP
+\item Personalización total
+\item Requiere conocimientos técnicos
+\item Uso de librerías XML
+\end{itemize}
+\end{block}
+\end{columns}
+\end{frame}
+
+\begin{frame}{Proceso de Generación Paso a Paso}
+\begin{center}
+\begin{tikzpicture}[scale=0.85]
+% Paso 1
+\draw[fill=azulprincipal!30, draw=azulprincipal, line width=2pt, rounded corners] (0,0) rectangle (2.5,1.5);
+\node[text width=2.3cm, align=center] at (1.25,0.75) {\footnotesize \textbf{1. Crear factura} con datos obligatorios};
+
+% Flecha
+\draw[->, line width=2pt, azulprincipal] (2.5,0.75) -- (3.2,0.75);
+
+% Paso 2
+\draw[fill=azulprincipal!30, draw=azulprincipal, line width=2pt, rounded corners] (3.2,0) rectangle (5.7,1.5);
+\node[text width=2.3cm, align=center] at (4.45,0.75) {\footnotesize \textbf{2. Generar} archivo Facturae (XML)};
+
+% Flecha
+\draw[->, line width=2pt, azulprincipal] (5.7,0.75) -- (6.4,0.75);
+
+% Paso 3
+\draw[fill=azulprincipal!30, draw=azulprincipal, line width=2pt, rounded corners] (6.4,0) rectangle (8.9,1.5);
+\node[text width=2.3cm, align=center] at (7.65,0.75) {\footnotesize \textbf{3. Firmar} electrónicamente};
+
+% Flecha
+\draw[->, line width=2pt, azulprincipal] (8.9,0.75) -- (9.6,0.75);
+
+% Paso 4
+\draw[fill=verdeclaro!30, draw=verdeclaro, line width=2pt, rounded corners] (9.6,0) rectangle (12.1,1.5);
+\node[text width=2.3cm, align=center] at (10.85,0.75) {\footnotesize \textbf{4. Validar} formato y firma};
+
+% Flecha hacia abajo
+\draw[->, line width=2pt, verdeclaro] (10.85,0) -- (10.85,-0.7);
+
+% Paso 5
+\draw[fill=naranjaacento!30, draw=naranjaacento, line width=2pt, rounded corners] (9.1,-2.2) rectangle (12.6,-0.7);
+\node[text width=3.3cm, align=center] at (10.85,-1.45) {\footnotesize \textbf{5. Enviar} a la Administración (FACe)};
+\end{tikzpicture}
+\end{center}
+
+\vspace{0.5cm}
+
+\begin{alertblock}{Importante}
+La factura debe estar firmada electrónicamente antes de su envío. Sin firma válida, será rechazada automáticamente.
+\end{alertblock}
+\end{frame}
+
+\begin{frame}[fragile]{Estructura de una Factura Facturae}
+\begin{block}{Formato XML}
+El formato Facturae es un archivo XML con estructura definida:
+\end{block}
+
+\begin{center}
+\begin{tikzpicture}
+\draw[fill=grisclaro, draw=azuloscuro, line width=1pt, rounded corners] (0,0) rectangle (12,5);
+
+% Cabecera
+\node[anchor=west, font=\tiny\ttfamily] at (0.3,4.5) {<?xml version="1.0" encoding="UTF-8"?>};
+\node[anchor=west, font=\tiny\ttfamily] at (0.3,4.1) {<Facturae>};
+
+% Partes principales
+\node[anchor=west, font=\tiny\ttfamily, text=azulprincipal] at (0.8,3.7) {<FileHeader>};
+\node[anchor=west, font=\tiny\ttfamily] at (1.3,3.4) {<!-- Información general de la factura -->};
+\node[anchor=west, font=\tiny\ttfamily, text=azulprincipal] at (0.8,3.1) {</FileHeader>};
+
+\node[anchor=west, font=\tiny\ttfamily, text=verdeclaro] at (0.8,2.7) {<Parties>};
+\node[anchor=west, font=\tiny\ttfamily] at (1.3,2.4) {<!-- Datos del emisor y receptor -->};
+\node[anchor=west, font=\tiny\ttfamily, text=verdeclaro] at (0.8,2.1) {</Parties>};
+
+\node[anchor=west, font=\tiny\ttfamily, text=naranjaacento] at (0.8,1.7) {<Invoices>};
+\node[anchor=west, font=\tiny\ttfamily] at (1.3,1.4) {<!-- Líneas de factura, importes, IVA -->};
+\node[anchor=west, font=\tiny\ttfamily, text=naranjaacento] at (0.8,1.1) {</Invoices>};
+
+\node[anchor=west, font=\tiny\ttfamily] at (0.3,0.7) {</Facturae>};
+\node[anchor=west, font=\tiny\ttfamily, text=azuloscuro] at (0.3,0.3) {<!-- Firma electrónica al final del documento -->};
+\end{tikzpicture}
+\end{center}
+\end{frame}
+
+% SECCIÓN 6: Envío de facturas
+\section{Envío de Facturas a las Administraciones}
+
+\begin{frame}{¿Cómo se envían las Facturas Electrónicas?}
+\begin{block}{Punto General de Entrada: FACe}
+\textbf{FACe} (Factura Electrónica) es el punto general de entrada de facturas electrónicas de la Administración General del Estado.
+\end{block}
+
+\vspace{0.3cm}
+
+\begin{columns}[T]
+\column{0.5\textwidth}
+\textbf{Características de FACe:}
+\begin{itemize}
+\item Portal único de entrada
+\item Disponible 24/7
+\item Validación automática
+\item Registro de facturas
+\item Seguimiento en tiempo real
+\item Notificaciones automáticas
+\end{itemize}
+
+\column{0.5\textwidth}
+\textbf{Acceso a FACe:}
+\begin{itemize}
+\item URL: \texttt{face.gob.es}
+\item Certificado digital obligatorio
+\item Interfaz web intuitiva
+\item También disponible API
+\item Servicio gratuito
+\item Soporte técnico
+\end{itemize}
+\end{columns}
+\end{frame}
+
+\begin{frame}{Otros Puntos de Entrada}
+\begin{block}{Además de FACe}
+Algunas Administraciones tienen sus propios puntos de entrada:
+\end{block}
+
+\vspace{0.3cm}
+
+\begin{itemize}
+\item \textbf{Comunidades Autónomas:}
+\begin{itemize}
+\item Cada CCAA puede tener su plataforma
+\item Ejemplos: e-FACT (Cataluña), Batuz (País Vasco)
+\item Algunas también aceptan FACe
+\end{itemize}
+
+\item \textbf{Entidades Locales:}
+\begin{itemize}
+\item Pueden usar FACe o plataformas propias
+\item Consultar con cada ayuntamiento
+\end{itemize}
+
+\item \textbf{Otras entidades públicas:}
+\begin{itemize}
+\item Universidades, organismos autónomos
+\item Información en sus portales web
+\end{itemize}
+\end{itemize}
+
+\vspace{0.3cm}
+
+\begin{alertblock}{Recomendación}
+Verificar siempre el punto de entrada correcto antes de enviar la factura.
+\end{alertblock}
+\end{frame}
+
+\begin{frame}{Proceso de Envío a través de FACe}
+\begin{enumerate}
+\item \textbf{Acceso al portal FACe}
+\begin{itemize}
+\item Identificación con certificado digital
+\item Seleccionar "Presentar factura"
+\end{itemize}
+
+\item \textbf{Identificación del destinatario}
+\begin{itemize}
+\item Buscar organismo receptor
+\item Seleccionar oficina contable y órgano gestor
+\item Verificar datos
+\end{itemize}
+
+\item \textbf{Carga de la factura}
+\begin{itemize}
+\item Subir archivo Facturae (XML firmado)
+\item Opcionalmente, adjuntar documentación adicional
+\end{itemize}
+
+\item \textbf{Validación automática}
+\begin{itemize}
+\item FACe valida formato, firma y contenido
+\item Si hay errores, se notifican inmediatamente
+\end{itemize}
+
+\item \textbf{Registro y envío}
+\begin{itemize}
+\item Asignación de código de registro
+\item Envío automático al destinatario
+\item Notificación por email
+\end{itemize}
+\end{enumerate}
+\end{frame}
+
+\begin{frame}{Estados de una Factura en FACe}
+\begin{center}
+\begin{tikzpicture}[scale=0.8]
+% Estado 1: Registrada
+\draw[fill=azulprincipal!30, draw=azulprincipal, line width=2pt, rounded corners] (0,4) rectangle (3,5.5);
+\node[text width=2.8cm, align=center] at (1.5,4.75) {\textbf{Registrada}};
+
+\draw[->, line width=2pt, azulprincipal] (1.5,4) -- (1.5,3.3);
+
+% Estado 2: Enviada
+\draw[fill=azulprincipal!30, draw=azulprincipal, line width=2pt, rounded corners] (0,1.8) rectangle (3,3.3);
+\node[text width=2.8cm, align=center] at (1.5,2.55) {\textbf{Enviada} a la Administración};
+
+\draw[->, line width=2pt, azulprincipal] (3,2.55) -- (4.5,2.55);
+
+% Estado 3: Contabilizada
+\draw[fill=verdeclaro!30, draw=verdeclaro, line width=2pt, rounded corners] (4.5,1.8) rectangle (7.5,3.3);
+\node[text width=2.8cm, align=center] at (6,2.55) {\textbf{Contabilizada} por la Administración};
+
+\draw[->, line width=2pt, verdeclaro] (7.5,2.55) -- (9,2.55);
+
+% Estado 4: Aceptada/Pagada
+\draw[fill=naranjaacento!30, draw=naranjaacento, line width=2pt, rounded corners] (9,1.8) rectangle (12,3.3);
+\node[text width=2.8cm, align=center] at (10.5,2.55) {\textbf{Aceptada} y en proceso de pago};
+
+% Estado alternativo: Rechazada
+\draw[->, line width=2pt, red] (1.5,1.8) -- (1.5,0.5);
+\draw[fill=red!30, draw=red, line width=2pt, rounded corners] (0,-0.5) rectangle (3,0.5);
+\node[text width=2.8cm, align=center] at (1.5,0) {\textbf{Rechazada}};
+\end{tikzpicture}
+\end{center}
+
+\vspace{0.3cm}
+
+\begin{alertblock}{Seguimiento}
+Puede consultar el estado de sus facturas en cualquier momento desde el portal FACe.
+\end{alertblock}
+\end{frame}
+
+\begin{frame}{Motivos de Rechazo más Comunes}
+\begin{columns}[T]
+\column{0.5\textwidth}
+\textbf{Errores técnicos:}
+\begin{itemize}
+\item Formato Facturae incorrecto
+\item Firma electrónica inválida
+\item Versión de Facturae obsoleta
+\item Archivo corrupto o mal formado
+\end{itemize}
+
+\vspace{0.3cm}
+
+\textbf{Errores de contenido:}
+\begin{itemize}
+\item Datos obligatorios faltantes
+\item NIF/CIF incorrecto
+\item Importes mal calculados
+\item Fecha de factura errónea
+\end{itemize}
+
+\column{0.5\textwidth}
+\textbf{Errores administrativos:}
+\begin{itemize}
+\item Destinatario incorrecto
+\item Oficina contable errónea
+\item Órgano gestor no válido
+\item Factura duplicada
+\end{itemize}
+
+\vspace{0.3cm}
+
+\textbf{Solución:}
+\begin{itemize}
+\item Revisar el mensaje de error
+\item Corregir la factura
+\item Volver a firmar
+\item Reenviar la factura
+\end{itemize}
+\end{columns}
+
+\vspace{0.5cm}
+
+\begin{exampleblock}{Consejo}
+Utilice las herramientas de validación antes de enviar para evitar rechazos.
+\end{exampleblock}
+\end{frame}
+
+% SECCIÓN 7: Conclusiones
+\section{Conclusiones}
+
+\begin{frame}{Resumen: Puntos Clave}
+\begin{enumerate}
+\item La \textbf{factura electrónica} es un documento digital con plena validez legal
+
+\item La \textbf{Ley 25/2013} establece la obligatoriedad para proveedores de AAPP
+
+\item Es \textbf{obligatoria desde 2015-2018} según el tipo de administración
+
+\item Ofrece \textbf{importantes ventajas}: ahorro de costes, tiempo y errores
+
+\item Se genera en \textbf{formato Facturae} con firma electrónica
+
+\item Se envía a través de \textbf{FACe} u otros puntos de entrada autonómicos
+
+\item Permite \textbf{seguimiento en tiempo real} del estado de las facturas
+\end{enumerate}
+\end{frame}
+
+\begin{frame}{Beneficios Globales}
+\begin{center}
+\begin{tikzpicture}
+% Centro
+\draw[fill=azulprincipal, draw=azuloscuro, line width=2pt] (6,3) circle (1.5cm);
+\node[text width=2.5cm, align=center, white] at (6,3) {\textbf{Facturación Electrónica}};
+
+% Beneficio 1
+\draw[fill=verdeclaro!50, draw=verdeclaro, line width=1.5pt, rounded corners] (1,5) rectangle (4,6);
+\node[text width=2.8cm, align=center] at (2.5,5.5) {\footnotesize Eficiencia administrativa};
+\draw[->, line width=1.5pt, verdeclaro] (4,5.5) -- (4.7,3.8);
+
+% Beneficio 2
+\draw[fill=verdeclaro!50, draw=verdeclaro, line width=1.5pt, rounded corners] (8,5) rectangle (11,6);
+\node[text width=2.8cm, align=center] at (9.5,5.5) {\footnotesize Ahorro económico};
+\draw[->, line width=1.5pt, verdeclaro] (8,5.5) -- (7.3,3.8);
+
+% Beneficio 3
+\draw[fill=naranjaacento!50, draw=naranjaacento, line width=1.5pt, rounded corners] (1,1) rectangle (4,2);
+\node[text width=2.8cm, align=center] at (2.5,1.5) {\footnotesize Transparencia y control};
+\draw[->, line width=1.5pt, naranjaacento] (4,1.5) -- (4.7,2.2);
+
+% Beneficio 4
+\draw[fill=naranjaacento!50, draw=naranjaacento, line width=1.5pt, rounded corners] (8,1) rectangle (11,2);
+\node[text width=2.8cm, align=center] at (9.5,1.5) {\footnotesize Sostenibilidad};
+\draw[->, line width=1.5pt, naranjaacento] (8,1.5) -- (7.3,2.2);
+\end{tikzpicture}
+\end{center}
+\end{frame}
+
+\begin{frame}{Recomendaciones Finales}
+\begin{block}{Para implementar con éxito la facturación electrónica:}
+\end{block}
+
+\begin{enumerate}
+\item \textbf{Formación}: Capacite a su personal en el uso de las herramientas
+
+\item \textbf{Certificado digital}: Obtenga un certificado reconocido
+
+\item \textbf{Software adecuado}: Elija una solución que se adapte a sus necesidades
+
+\item \textbf{Pruebas}: Realice envíos de prueba antes de facturas reales
+
+\item \textbf{Verificación}: Compruebe siempre el destinatario correcto
+
+\item \textbf{Seguimiento}: Monitorice el estado de sus facturas regularmente
+
+\item \textbf{Archivo}: Conserve las facturas electrónicas según normativa (4 años)
+\end{enumerate}
+\end{frame}
+
+\begin{frame}{Recursos Útiles}
+\begin{block}{Enlaces de interés}
+\begin{itemize}
+\item \textbf{Portal FACe}: \texttt{https://face.gob.es}
+\item \textbf{Ministerio de Hacienda}: Información sobre Facturae
+\item \textbf{AEAT}: Herramientas de facturación electrónica
+\item \textbf{Guía de facturación electrónica}: Disponible en FACe
+\item \textbf{Soporte técnico FACe}: \texttt{soporte.face@correo.gob.es}
+\end{itemize}
+\end{block}
+
+\vspace{0.3cm}
+
+\begin{exampleblock}{Normativa}
+\begin{itemize}
+\item Ley 25/2013, de 27 de diciembre
+\item Real Decreto 1619/2012 (Facturae)
+\item Ley 37/1992 del IVA (modificada)
+\end{itemize}
+\end{exampleblock}
+\end{frame}
+
+% Diapositiva final
+\begin{frame}[plain]
+\begin{center}
+\vspace{2cm}
+{\Huge \textcolor{azulprincipal}{\textbf{¡Gracias por su atención!}}}
+
+\vspace{1cm}
+
+{\Large Facturación Electrónica}
+
+\vspace{0.5cm}
+
+{\large Modernización y eficiencia en la gestión administrativa}
+
+\vspace{2cm}
+
+{\large ¿Preguntas?}
+\end{center}
+\end{frame}
+
+\end{document}
